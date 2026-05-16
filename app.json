@@ -13,7 +13,12 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.owasprnfintech.test",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Authenticate with Face ID to access secure features"
+      },
+      "appleTeamId": "V993Z3KD7P"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +26,15 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.owasprnfintech.test"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite"
+    ]
   }
 }
